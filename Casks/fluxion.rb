@@ -1,6 +1,6 @@
 cask "fluxion" do
-  version "0.23.2"
-  sha256 "ec019b6bb6bbe691e34861d6fb0e9cad4637a16919cc2332ab34093900f21d82"
+  version "0.23.3"
+  sha256 "64ed1cf5d07d772bc4f202ec02db7f21e646a2cc40132639edbb56e3c1e7f03c"
 
   url "https://github.com/anudeep-gad12/fluxion-releases/releases/download/v#{version}/Fluxion-macos-arm64.zip"
   name "Fluxion"
